@@ -1,0 +1,70 @@
+﻿@{
+    ViewData["Title"] = "Submit Claim";
+}
+<div class="container mt-5">
+    <!-- Page Header -->
+    <div class="text-center mb-4">
+        <h1 class="display-5 fw-bold text-primary">Lecturer Claim Submission</h1>
+        <p class="text-muted">Submit your monthly claims quickly and securely</p>
+    </div>
+    <!-- Claim Form Card -->
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-lg border-0 rounded-4">
+                <div class="card-body p-4">
+                    <h5 class="card-title text-secondary mb-4">
+                        <i class="bi bi-pencil-square me-2"></i> Claim Details
+                    </h5>
+                    <form method="post" enctype="multipart/form-data">
+                        <!-- Lecturer Name -->
+                        <div class="mb-3">
+                            <label for="lecturerName" class="form-label fw-semibold">Name</label>
+                            <input type="text" class="form-control rounded-3" id="lecturerName" name="LecturerName" placeholder="Enter your name" required />
+                        </div>
+                        <!-- Lecturer Email -->
+                        <div class="mb-3">
+                            <label for="lecturerEmail" class="form-label fw-semibold">Email</label>
+                            <input type="email" class="form-control rounded-3" id="lecturerEmail" name="LecturerEmail" placeholder="Enter your email" required />
+                        </div>
+                        <!-- Lecturer Department -->
+                        <div class="mb-3">
+                            <label for="lecturerDepartment" class="form-label fw-semibold">Department</label>
+                            <input type="text" class="form-control rounded-3" id="lecturerDepartment" name="LecturerDepartment" placeholder="Enter your department" required />
+                        </div>
+                        <!-- Claim Amount -->
+                        <div class="mb-3">
+                            <label for="claimAmount" class="form-label fw-semibold">Claim Amount</label>
+                            <input type="number" class="form-control rounded-3" id="claimAmount" name="ClaimAmount" placeholder="Enter claim amount" required />
+                        </div>
+                        <!-- Hours Worked -->
+                        <div class="mb-3">
+                            <label for="hoursWorked" class="form-label fw-semibold">Hours Worked</label>
+                            <input type="number" class="form-control rounded-3" id="hoursWorked" name="HoursWorked" placeholder="Enter hours worked" required />
+                        </div>
+                        <!-- Hourly Rate -->
+                        <div class="mb-3">
+                            <label for="hourlyRate" class="form-label fw-semibold">Hourly Rate</label>
+                            <input type="number" step="0.01" class="form-control rounded-3" id="hourlyRate" name="HourlyRate" placeholder="Enter hourly rate" required />
+                        </div>
+                        <!-- Submission Date -->
+                        <div class="mb-3">
+                            <label for="submissionDate" class="form-label fw-semibold">Submission Date</label>
+                            <input type="date" class="form-control rounded-3" id="submissionDate" name="SubmissionDate" required />
+                        </div>
+                        <!-- Supporting Documents -->
+                        <div class="mb-3">
+                            <label for="supportDocs" class="form-label fw-semibold">Upload Supporting Documents</label>
+                            <input type="file" class="form-control rounded-3" id="supportDocs" name="SupportingDocumentFile" required />
+                        </div>
+                        <!-- Submit Button -->
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary rounded-pill shadow-sm">
+                                <i class="bi bi-send-check me-2"></i> Submit Claim
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
